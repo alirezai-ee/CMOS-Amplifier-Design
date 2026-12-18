@@ -1,5 +1,6 @@
 # CMOS-Amplifier-Design
 Design and simulation of three different CMOS amplifiers, using Cadence Virtuoso.
+
 The first project:
 <img width="534" height="613" alt="1" src="https://github.com/user-attachments/assets/568a11ed-b987-4a89-aca6-f4d8e9dcf87a" />
 
